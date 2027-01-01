@@ -39,3 +39,12 @@ Visit each project's repository for its source files, available packages, docume
 MayuuniX develops software independently, with a focus on practical technology and computing environments in Africa and beyond.
 
 **MayuuniX — Building practical technology, independently.**
+
+## Creator and maintainer
+
+**Mayuu — Fidelis Chikwata** is the creator and maintainer of MayuuniX.
+
+He is a C programmer focused on Unix-style software and close-to-hardware engineering, building practical applications for Africa and resource-constrained computers. The MayuuniX approach is to build software by purpose: do one thing at a time, do it properly, and document what the software actually does.
+
+- Personal profile: https://github.com/mayuujay
+- MayuuniX: https://github.com/MayuuniX
